@@ -1,11 +1,11 @@
 {
-  "decreeLabel": "Vyhláška č. 573/2025 Sb. (ve znění novel č. 78/2026 a 175/2026 Sb.)",
+  "decreeLabel": "Vyhláška č. 573/2025 Sb. (ve znění novel č. 78/2027)",
   "decreeYear": 2026,
   "baseKmRate": 5.90,
   "fuelPrices": {
     "petrol_95": 41.80,
     "petrol_98": 39.00,
     "diesel": 44.50,
-    "electricity": 15.00
+    "electricity": 7.20
   }
 }
