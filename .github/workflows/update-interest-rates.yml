@@ -1,0 +1,5 @@
+name: Aktualizace zákonných úroků z ČNB
+on:
+  workflow_dispatch:
+jobs:
+  # sem přijdou kroky, které spustí skript pro stažení dat z ČNB
