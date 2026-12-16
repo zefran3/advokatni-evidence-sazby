@@ -3,9 +3,10 @@
   "updatedAt": "2026-12-16",
   "source": "CNB 2T repo + 8 p.b. (narizeni vlady c. 351/2013 Sb.)",
   "rates": [
-    { "from": "2026-07-01", "to": null, "repoRate": 3.5, "statutoryRate": 11.5, "label": "2. pololetí 2026 (ověřit na cnb.cz)" },
-    { "from": "2026-01-01", "to": "2026-06-30", "repoRate": 3.5, "statutoryRate": 11.5, "label": "1. pololetí 2026 (ověřit na cnb.cz)" },
-    { "from": "2025-07-01", "to": "2025-12-31", "repoRate": 3.5, "statutoryRate": 11.5, "label": "2. pololetí 2025 (ověřit na cnb.cz)" },
+    { "from": "2027-01-01", "to": null, "repoRate": 4.0, "statutoryRate": 12.0, "label": "1. pololetí 2027" },
+    { "from": "2026-07-01", "to": "2026-12-31", "repoRate": 3.5, "statutoryRate": 11.5, "label": "2. pololetí 2026" },
+    { "from": "2026-01-01", "to": "2026-06-30", "repoRate": 3.5, "statutoryRate": 11.5, "label": "1. pololetí 2026" },
+    { "from": "2025-07-01", "to": "2025-12-31", "repoRate": 3.5, "statutoryRate": 11.5, "label": "2. pololetí 2025" },
     { "from": "2025-01-01", "to": "2025-06-30", "repoRate": 4.0, "statutoryRate": 12.0, "label": "1. pololetí 2025" },
     { "from": "2024-07-01", "to": "2024-12-31", "repoRate": 4.75, "statutoryRate": 12.75, "label": "2. pololetí 2024" },
     { "from": "2024-01-01", "to": "2024-06-30", "repoRate": 6.75, "statutoryRate": 14.75, "label": "1. pololetí 2024" },
