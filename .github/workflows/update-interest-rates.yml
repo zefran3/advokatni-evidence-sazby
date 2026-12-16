@@ -1,5 +1,35 @@
 name: Aktualizace zákonných úroků z ČNB
+
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
-  # sem přijdou kroky, které spustí skript pro stažení dat z ČNB
+  update-rates:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Stažení repozitáře
+        uses: actions/checkout@v4
+
+      - name: Nastavení Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Aktualizace statutory-interest-rates.json z ČNB
+        run: node scripts/update-interest-rates.mjs
+
+      - name: Uložení změn do repozitáře
+        run: |
+          if git diff --quiet statutory-interest-rates.json; then
+            echo "Žádné změny k uložení."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add statutory-interest-rates.json
+          git commit -m "Automatická aktualizace zákonných úroků z ČNB"
+          git push
