@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-01-01",
+  "alimony": {
+    "interest_on_arrears": {
+      "effective_from": "2026-01-01",
+      "increased_daily_permille": 2.5,
+      "increased_period_months": 6,
+      "legal_reference": "NV č. 517/2025 Sb. (novela NV č. 351/2013 Sb.)"
+    },
+    "control_amount_decree": {
+      "effective_from": "2026-01-01",
+      "living_minimum_czk": 4860,
+      "housing_and_energy_czk": 11730,
+      "base_ratio": 0.85,
+      "limit_multiplier": 1.9,
+      "legal_reference": "NV č. 595/2006 Sb."
+    },
+    "msp_table": {
+      "revision": "2026",
+      "days_per_month": 30.4,
+      "valorization_bonus_pct": 1,
+      "control_percent_by_obligations": {
+        "1": null,
+        "2": 66,
+        "3": 55,
+        "4": 50
+      },
+      "stages": [
+        {
+          "id": "preschool",
+          "label": "Předškolní věk",
+          "age_label": "0–5 let",
+          "rates_by_obligations": { "1": 14, "2": 12, "3": 10, "4": 8 }
+        },
+        {
+          "id": "elementary_1",
+          "label": "I. stupeň ZŠ",
+          "age_label": "6–10 let",
+          "rates_by_obligations": { "1": 16, "2": 14, "3": 12, "4": 10 }
+        },
+        {
+          "id": "elementary_2",
+          "label": "II. stupeň ZŠ",
+          "age_label": "11–15 let",
+          "rates_by_obligations": { "1": 18, "2": 16, "3": 14, "4": 12 }
+        },
+        {
+          "id": "high_school_plus",
+          "label": "SŠ a vyšší vzdělávání",
+          "age_label": "16 a více let",
+          "rates_by_obligations": { "1": 20, "2": 18, "3": 16, "4": 14 }
+        }
+      ]
+    }
+  }
+}
