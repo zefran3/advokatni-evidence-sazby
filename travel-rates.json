@@ -1,11 +1,11 @@
 {
-  "decreeLabel": "Vyhláška č. 573/2025 Sb. (Aktuální znění od 1. 10. 2026 (175/2026 Sb.)",
-  "decreeYear": 2026,
-  "baseKmRate": 5.90,
+  "decreeLabel": "Vyhláška č. 301/2026 Sb.",
+  "decreeYear": 2027,
+  "baseKmRate": 6.00,
   "fuelPrices": {
-    "petrol_95": 41.80,
-    "petrol_98": 39.00,
-    "diesel": 44.50,
-    "electricity": 7.20
+    "petrol_95": 39.70,
+    "petrol_98": 43.30,
+    "diesel": 44.90,
+    "electricity": 6.50
   }
 }
